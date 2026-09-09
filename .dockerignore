@@ -1,0 +1,9 @@
+.env
+.env.*
+!.env.example
+bin/
+data/
+.git/
+.cursor/
+*.md
+docs/
