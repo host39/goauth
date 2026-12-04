@@ -4,6 +4,5 @@
 bin/
 data/
 .git/
-.cursor/
 *.md
 docs/
